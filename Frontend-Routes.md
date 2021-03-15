@@ -3,15 +3,15 @@
 * login
   * SessionForm
 * /signup
-* * SessionForm
+  * SessionForm
 * /home
-* * CurrentUserShow
+  * CurrentUserShow
 * /search
-* * Search
+  * Search
 * users/:userId
-* * UserShow
+  * UserShow
 * artists/:artistId
-* * ArtistShow
-* * AlbumIndex
-* * SongIndex
+  * ArtistShow
+  * AlbumIndex
+  * SongIndex
 
