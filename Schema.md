@@ -53,5 +53,14 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+## playlistings
+
+|column name|data type|details| 
+|-----------|---------|-------| 
+|id|integer|not null, primary key| 
+|playlist_id|string|not null, indexed| 
+|song_id|integer|not null, indexed, foreign key| 
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
