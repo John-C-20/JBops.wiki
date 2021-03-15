@@ -1,5 +1,5 @@
 * /
-> * Splash
+   * Splash
 * login
 * * SessionForm
 * /signup
@@ -14,3 +14,4 @@
 * * ArtistShow
 * * AlbumIndex
 * * SongIndex
+
