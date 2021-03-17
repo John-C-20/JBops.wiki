@@ -17,12 +17,14 @@
       1: {
         id: 1,
         songTitle: "Lovesick Girls",
-        albumID: 1
+        albumID: 1,
+        song_url: " "
       },
       2: {
         id: 2, 
         songTitle: "I Can't Stop Me",
-        albumID: 2 
+        albumID: 2,
+        song_url: " "
       },
     },
     albums: {
@@ -51,7 +53,8 @@
       1: {
         id: 1, 
         playlistName: "KPOP",
-        userID: 1 
+        userID: 1,
+        songs: { } 
       }
     },
     ui: {
@@ -62,7 +65,11 @@
       login: ["Incorrect Username/password combination"]
     },
     session: {
-      currentUserID: 9001 
+      currentUserID: {
+        id: 1,
+        username: "coolguy123", 
+        email: "coolguy123@gmail.com"
+      },
     }    
   }
 }
