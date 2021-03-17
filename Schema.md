@@ -20,7 +20,7 @@
 |-----------|---------|-------| 
 |id|integer|not null, primary key| 
 |song_title|string|not null, indexed| 
-|album_id|integer|not null, indexed, foreign key| 
+|album_id|integer|not null, indexed, foreign key|  
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -31,6 +31,7 @@
 |id|integer|not null, primary key| 
 |album_title|string|not null, indexed| 
 |artist_id|integer|not null, indexed, foreign key| 
+|album_year|integer|not null| 
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -40,6 +41,7 @@
 |-----------|---------|-------| 
 |id|integer|not null, primary key| 
 |name|string|not null, indexed|  
+|bio|text|not null| 
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
