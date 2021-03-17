@@ -16,7 +16,7 @@
 * DELETE /api/session log out
 
 
-##search
+## search
 * GET /api/search search route
 
 
