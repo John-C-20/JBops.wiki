@@ -3,7 +3,7 @@
 * login
   * SessionForm
 * /signup
-  * SessionForm
+  * new user form
 * /home
   * CurrentUserShow
 * /search
